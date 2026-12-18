@@ -1,0 +1,18 @@
+
+#Distances are in blocks. The speaker's radio decides how far the call reaches.
+[radio]
+	#Players must carry a radio to talk and listen.
+	needRadioItem = true
+	#Normal radio: perfect signal up to here.
+	#Range: 0 ~ 100000
+	clearDistance = 500
+	#Normal radio: signal is gone here.
+	#Range: 1 ~ 100000
+	maxDistance = 1000
+	#Military radio: perfect signal up to here.
+	#Range: 0 ~ 100000
+	militaryClearDistance = 1500
+	#Military radio: signal is gone here.
+	#Range: 1 ~ 100000
+	militaryMaxDistance = 3000
+
