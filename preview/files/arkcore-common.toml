@@ -1,0 +1,31 @@
+
+[winter]
+	#Keep it snowing in the Overworld at all times.
+	endlessSnowfall = true
+	#Put Serene Seasons back to mid-winter every time the server starts.
+	lockSeasonToWinter = true
+	#How many layers deep falling snow can pile up (8 = a full block).
+	#Range: 1 ~ 8
+	snowLayers = 1
+
+[map]
+	#Which players everyone sees on Xaero's maps, at any distance: EVERYONE, GROUP (only your own group) or NOBODY.
+	#Allowed Values: EVERYONE, GROUP, NOBODY
+	showPlayers = "EVERYONE"
+
+[groups]
+	#Most players in one group: 2 is duo, 4 is squad.
+	#Range: 2 ~ 8
+	size = 2
+
+[weapons]
+	#Weapons only work from their own slot: keys 1 and 2 big guns, 3 small guns, 4 melee. More weapons can stay in the bag.
+	weaponSlots = true
+	#Allow weapons in the other hand too, for two pistols at once.
+	otherHand = false
+	#Put a weapon in another group than the mod would choose: a gun id like tacz:ak47 or an item id.
+	big = ["immersiveengineering:railgun", "create:potato_cannon", "spore:syringe_gun"]
+	small = ["immersiveengineering:revolver", "apocalypsenow:nail_gun"]
+	melee = ["apocalypsenow:sledge_hammer", "apocalypsenow:sledgehammerr", "apocalypsenow:survival_axe", "apocalypsenow:ice_axe", "apocalypsenow:meat_hammer", "apocalypsenow:broken_baseball_bat"]
+	noWeapon = ["bf1:syringe", "createbigcannons:ram_rod", "createdieselgenerators:hammer", "item_scrapper:scrapping_hammer", "apocalypsenow:dynamite_roll", "apocalypsenow:shuriken", "apocalypsenow:throwableknife", "farmersdelight:skillet", "cfm:spatula", "refurbished_furniture:spatula", "bakery:rolling_pin"]
+
