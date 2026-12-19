@@ -11,7 +11,7 @@
 [map]
 	#Which players everyone sees on Xaero's maps, at any distance: EVERYONE, GROUP (only your own group) or NOBODY.
 	#Allowed Values: EVERYONE, GROUP, NOBODY
-	showPlayers = "EVERYONE"
+	showPlayers = "GROUP"
 
 [groups]
 	#Most players in one group: 2 is duo, 4 is squad.
